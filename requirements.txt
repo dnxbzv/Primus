@@ -1,0 +1,10 @@
+openwakeword
+faster-whisper
+sounddevice
+soundfile
+piper-tts
+psutil
+numpy
+reportlab
+python-pptx
+openpyxl
