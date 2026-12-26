@@ -1,0 +1,19 @@
+# secrets and private data - never upload
+config.json
+memory.json
+assistant_log.txt
+crash_log.txt
+
+# files Primus creates while running
+code_output.txt
+generated_document.pdf
+generated_presentation.pptx
+generated_spreadsheet.xlsx
+research_result.html
+reply.wav
+
+# downloaded voice model (large)
+en_US-libritts_r-medium.onnx
+en_US-libritts_r-medium.onnx.json
+
+__pycache__/
